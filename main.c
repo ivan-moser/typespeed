@@ -4,16 +4,20 @@
 #include ".\include\io.h"
 #include ".\include\calculate.h"
 
-int main(){
-    initialize();         //prepare and loading screen
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
 
+int main(){
+    char outputs[20][200];
+    char* random_phrase;
+    srand(time(NULL));
+
+    initialize();         //prepare and loading screen
+    srand(time(NULL));
+    
     while(1){
-        //countdown();
-        read_file();
-        //write_text();          // stats and text to copy
-        //read_input();           // read and perform checks 
-        //calculate_perf();
-        //print_result();   // screen and file
-          // contains print_file()
+        random_phrase = write_text(outputs);
+        read_input(random_phrase);
     }
 }

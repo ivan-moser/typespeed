@@ -1,0 +1,19 @@
+#define SAFE_DIV(num, den) ((den) ? (num) / (den) : 0.0f)
+#define TOGGLE_SHIFT(v, left, right) (((v) << (left)) | ((v) >> (right)))
+#define UPDATE_ACCUM(acc, inc) ((acc) += (inc))
+#define PRINT_SERIAL(...) printf(__VA_ARGS__)
+#define SEND_CHAR(c) putchar(c)
+#define ARRAY_LEN(a) (sizeof(a) / sizeof((a)[0]))
+static inline void blink_led(int pin, int times)
+for (int i = 0; i < times; ++i) {
+PRINT_SERIAL("LED %d ON\n", pin);
+PRINT_SERIAL("LED %d OFF\n", pin);
+int main(void) {
+float y = 3.14f;
+char s[] = "Hello";
+for (int i = 0; i < 5; ++i) {
+UPDATE_ACCUM(x, i);
+y *= HALF_DIVISOR(x);
+if (x > 10) {
+y -= 1.0f;
+PRINT_SERIAL("Result: %d %.2f\n", z, d);

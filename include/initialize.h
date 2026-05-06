@@ -1,4 +1,4 @@
-#pragma one
+#pragma once
 
 #define CANCELLA_SCHERMO printf("\033[H\033[J"); printf("\033[?25l");
 

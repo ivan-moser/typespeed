@@ -1,6 +1,6 @@
 #pragma once
+
 #include "initialize.h"
 
-void read_file();
-void load_stats();
-void print_file();
+int read_file(char outputs[][200]);
+char* get_random_output(char arr[][200], int size);
